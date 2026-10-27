@@ -16,10 +16,10 @@ Pushes to main upload the site to cPanel hosting for upgotech.in via FTP/FTPS.
 2. Add GitHub repository secrets
 In the GitHub repo: Settings → Secrets and variables → Actions → New repository secret
 
-Secret	        Example	                            Required
-FTP_SERVER      ftp.upgotech.in or server IP        Yes
-FTP_USERNAME    cPanel FTP username                 Yes
-FTP_PASSWORD    FTP password                        Yes
+Secret	            Example	                            Required
+FTP_SERVER          ftp.upgotech.in or server IP        Yes
+FTP_USERNAME        cPanel FTP username                 Yes
+FTP_PASSWORD        FTP password                        Yes
 
 The workflow deploys to /public_html/ over FTPS. If the host needs plain FTP or a different folder, edit .github/workflows/deploy.yml (protocol / server-dir).
 
